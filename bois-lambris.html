@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bois & Lambris - Vente de bois</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0e8;
+    color: #292019;
+}
+
+header {
+    background: #382416;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #704525;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffc477;
+}
+
+.hero {
+    background: linear-gradient(#0008, #0008),
+    url("atelier.jpg") center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a76532;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 28px;
+    color: #59351d;
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #704525;
+}
+
+.card p {
+    padding: 5px 12px 18px;
+}
+
+.price {
+    color: #a34e13;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+#atelier {
+    background: #e5d4bf;
+}
+
+#contact {
+    background: #382416;
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+}
+
+footer {
+    background: #21160f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BOIS & LAMBRIS</h1>
+    <p>La qualité du bois au service de vos constructions</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#bois">Nos bois</a>
+    <a href="#lambris">Lambris</a>
+    <a href="#atelier">Notre atelier</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="accueil">
+    <h2>Bienvenue chez Bois & Lambris</h2>
+    <p>Vente de bois de qualité et de lambris pour vos projets.</p>
+    <a href="#bois" class="btn">Découvrir nos produits</a>
+</div>
+
+<section id="bois">
+<div class="container">
+
+<h2>Nos différentes essences de bois</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="bilinga.jpg" alt="Bois Bilinga">
+<h3>BILINGA</h3>
+<p class="price">7 000 FCFA / m²</p>
+</div>
+
+<div class="card">
+<img src="ayous.jpg" alt="Bois Ayous">
+<h3>AYOUS</h3>
+<p class="price">5 000 FCFA / m²</p>
+</div>
+
+<div class="card">
+<img src="sapele.jpg" alt="Bois Sapelli">
+<h3>SAPELE</h3>
+<p class="price">6 500 FCFA / m²</p>
+</div>
+
+<div class="card">
+<img src="moabi.jpg" alt="Bois Moabi">
+<h3>MOABI</h3>
+<p class="price">7 000 FCFA / m²</p>
+</div>
+
+<div class="card">
+<img src="padouk.jpg" alt="Bois Padouk">
+<h3>PADOUK</h3>
+<p class="price">7 000 FCFA / m²</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="lambris">
+<div class="container">
+
+<h2>Nos lambris</h2>
+<p>Découvrez nos différents modèles de lambris.</p>
+
+<div class="gallery">
+<img src="lambris1.jpg" alt="Lambris en bois">
+<img src="lambris2.jpg" alt="Lambris intérieur">
+<img src="lambris3.jpg" alt="Lambris décoratif">
+</div>
+
+</div>
+</section>
+
+<section id="atelier">
+<div class="container">
+
+<h2>Notre atelier se trouve a awae maison rouge apres tank oil</h2>
+
+<p>
+Nous vous accueillons dans notre atelier pour découvrir
+nos produits et passer vos commandes.
+</p>
+
+<img src="atelier.jpg"
+style="width:100%;max-width:700px;
+height:350px;object-fit:cover;
+border-radius:10px;margin-top:20px;"
+alt="Notre atelier">
+
+<p style="margin-top:20px;">
+Adresse : À compléter avec l'adresse exacte de l'atelier.
+</p>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2>Contactez-nous</h2>
+
+<p>Pour vos commandes et renseignements :</p>
+
+<h3 style="margin-top:20px;">
+Téléphone : 677 58 63 43
+</h3>
+
+<a href="tel:+237677586343" class="btn">
+Appeler maintenant
+</a>
+
+<br>
+
+<a href="https://wa.me/237677586343"
+class="btn" target="_blank">
+Commander sur WhatsApp
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Bois & Lambris - Tous droits réservés.</p>
+<p>Qualité, résistance et élégance du bois.</p>
+</footer>
+
+</body>
+</html>
